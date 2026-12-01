@@ -1,0 +1,1 @@
+[{"values":["3.12"],"name":"Python.Version"},{"values":["PostgreSQL 16 (unit suite: SQLite in-memory; migration smoke test: real Postgres)"],"name":"Database"},{"values":["e322ca172271237141aedeea794c48b146947725"],"name":"Git.Commit"},{"values":["226/merge"],"name":"Git.Branch"},{"values":["633"],"name":"CI.RunNumber"}]
